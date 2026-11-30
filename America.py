@@ -25,7 +25,7 @@ def user_input_features():
 
 df = user_input_features()
 
-datos = pd.read_csv('AmericaTemperaturesByCity(1).csv', encoding='latin-1')
+datos = pd.read_csv('AmericaTemperaturesByCity.csv', encoding='latin-1')
 
 datos = datos[datos['Country'] == 'Mexico']
 
